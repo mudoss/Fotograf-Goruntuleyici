@@ -25,6 +25,10 @@ Windows version.
   indicator, the *Sharpen* button when on, checkmarks and default dialog buttons. It updates live when you change the colour.
   Windows 11 style uses the light accent shade Windows uses in dark mode, Windows 10 style the accent itself.
 
+## Screenshot
+
+![Fotograf Goruntuleyici](screenshot.png)
+
 ## Features
 
 - **Mouse wheel zoom** in and out, centred on the cursor (also + / -, the zoom button, double-click for 100%)
