@@ -4,6 +4,10 @@ The classic **Windows Fotoğraf Görüntüleyici**, rebuilt with a modern dark U
 control bar at the bottom. Everything else is in the right-click menu.
 The UI language follows Windows (Turkish on a Turkish system, English otherwise).
 
+## Download
+
+The built **`FotografGoruntuleyici-Setup.exe`** is included in this repository (and attached to the [latest release](https://github.com/mudoss/Fotograf-Goruntuleyici/releases/latest)). Run it — it needs administrator permission once — and it installs Fotograf Goruntuleyici with `FotografGoruntuleyici.exe`.
+
 ## Install
 
 1. Extract the folder and double-click **`Activate Fotograf Goruntuleyici.cmd`** (asks for administrator permission once).
