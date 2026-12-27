@@ -1,6 +1,6 @@
 # Fotograf Goruntuleyici
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 Fotograf Goruntuleyici is a dark, modern photo viewer for Windows.
 
@@ -15,6 +15,12 @@ Fotograf Goruntuleyici is a fast, clean image viewer designed as a modern dark-t
 - **🔍 Zoom & Pan**: Smooth zooming and navigation controls.
 - **🌙 Borderless Dark UI**: Clean, distraction-free presentation.
 - **🪶 Lightweight**: Low resource consumption.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
 
 ---
 
