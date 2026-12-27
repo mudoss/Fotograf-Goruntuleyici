@@ -1,5 +1,7 @@
 # Fotograf Goruntuleyici
 
+![Screenshot](screenshot.png)
+
 Fotograf Goruntuleyici is a dark, modern photo viewer for Windows.
 
 ## What It Is Used For
