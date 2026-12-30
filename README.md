@@ -1,76 +1,74 @@
-# Fotoğraf Görüntüleyici
+# Photo Viewer
 
-Fotoğraf Görüntüleyici, Windows için koyu ve modern bir fotoğraf görüntüleyicidir.
+Photo Viewer is a dark, modern photo viewer for Windows.
 
-## Ne İşe Yarar
-Fotoğraf Görüntüleyici, klasik Windows fotoğraf görüntüleyicisinin yerine geçen hızlı ve sade bir görüntüleyicidir; yaygın tüm resim formatlarını açar.
-
----
-
-## Program Özellikleri
-
-- **🖼️ Anında açılış**: resimler hızlıca çizilir ve gösterilir.
-- **🔍 Yakınlaştırma ve kaydırma**: yumuşak yakınlaştırma ve gezinme.
-- **🌙 Kenarlıksız koyu arayüz**: sade, dikkat dağıtmayan sunum.
-- **🪶 Hafif**: düşük bellek ve işlemci kullanımı.
-- **🗂️ Tüm yaygın formatlar**: JPG / JPEG, PNG, BMP, GIF, TIFF, ICO, WebP, HEIC / HEIF ve AVIF.
-- **🔄 Görüntü araçları**: resmi döndürme, keskinleştirme, fotoğraf bilgisi (ad, sıra, boyutlar, dosya boyutu), yazdırma ve panoya kopyalama.
-- **🎞️ Slayt gösterisi ve tam ekran**: `F11` slayt gösterisini başlatır (4 saniyede bir ilerler), `F` tam ekrana geçer.
-- **🪟 Windows 10 / 11 stili**: sağ tık menüsünden geçilebilen iki görünüm.
+## What It Is Used For
+Photo Viewer is a fast, clean image viewer designed as a modern dark-themed replacement for the classic Windows photo viewer, supporting all common image formats.
 
 ---
 
-## Ekran Görüntüleri
+## Program Features
 
-![Önizleme](screenshot.png)
-
----
-
-## Nasıl Kullanılır
-
-1. Fotoğraf Görüntüleyici'yi açın ya da resim dosyalarını bu programla ilişkilendirin.
-2. Resimlere yakınlaştırma ve kaydırma ile göz atın.
-
----
-
-## İndirme ve Kurulum
-
-1. [Releases](https://github.com/mudoss/Fotograf-Goruntuleyici/releases) sayfasından `FotografGoruntuleyici-Setup.exe` (kurulum) ya da `FotografGoruntuleyici.exe` (taşınabilir) indirin.
-2. Varsayılan resim görüntüleyici yapmak için `Activate Fotograf Goruntuleyici.cmd` dosyasına çift tıklayın ya da bir resme sağ tıklayıp **Birlikte aç > Başka bir uygulama seç > Fotoğraf Görüntüleyici**'yi seçin.
-3. `Revert to Windows Photos.cmd` kaydı siler ve Windows Fotoğraflar'ı varsayılan yapar.
-4. Windows 10 ve Windows 11'de çalışır — gereken .NET Framework 4.x Windows ile birlikte gelir.
+- **🖼️ Instant Loading**: Fast image rendering and display.
+- **🔍 Zoom & Pan**: Smooth zooming and navigation controls.
+- **🌙 Borderless Dark UI**: Clean, distraction-free presentation.
+- **🪶 Lightweight**: Low resource consumption.
+- **🗂️ All common formats**: JPG / JPEG, PNG, BMP, GIF, TIFF, ICO, WebP, HEIC / HEIF and AVIF.
+- **🔄 View tools**: rotate the picture, sharpen, show photo info (name, index, dimensions, file size), print and copy to the clipboard.
+- **🎞️ Slideshow & full screen**: `F11` starts a slideshow (advances every 4 seconds), `F` switches to full screen.
+- **🪟 Windows 10 / 11 style**: two looks, switchable from the right-click menu.
 
 ---
 
-## Klavye Kısayolları
+## Screenshots / Previews
 
-| Tuşlar | İşlem |
+![Preview](screenshot.png)
+
+---
+
+## How to Use
+
+1. Open Photo Viewer or associate image files with the app.
+2. Browse photos instantly with smooth zoom and pan controls.
+
+---
+
+## Download & Install
+
+1. Download `FotografGoruntuleyici-Setup.exe` (installer) or `FotografGoruntuleyici.exe` (portable) from the [Releases](https://github.com/mudoss/Fotograf-Goruntuleyici/releases) page.
+2. To use it as your default image viewer, double-click `Activate Fotograf Goruntuleyici.cmd` or right-click a picture and choose **Open with > Choose another app > Photo Viewer**.
+3. `Revert to Windows Photos.cmd` removes the registration and returns Windows Photos as the default.
+4. Runs on Windows 10 and Windows 11 — the .NET Framework 4.x it needs is already part of Windows.
+
+## Keyboard Shortcuts
+
+| Keys | Action |
 |---|---|
-| `Left` / `PageUp` | Önceki resim |
-| `Right` / `PageDown` / `Space` | Sonraki resim |
-| `Home` / `End` | İlk / son resim |
-| `Up` / `+` | Yakınlaştır |
-| `Down` / `-` | Uzaklaştır |
-| `0` | Pencereye sığdır |
-| `1` | Gerçek boyut |
-| `R` / `Shift+R` | Sağa / sola döndür |
-| `S` | Keskinleştir |
-| `I` | Bilgiyi göster / gizle |
-| `F` | Tam ekran |
-| `F11` | Slayt gösterisini başlat / durdur |
-| `Esc` | Tam ekrandan ya da slayt gösterisinden çık |
-| `Del` | Resmi sil (Geri Dönüşüm Kutusu) |
-| `Ctrl+C` | Resmi kopyala |
-| `Ctrl+O` | Resim aç |
-| `Ctrl+P` | Yazdır |
+| `Left` / `PageUp` | Previous picture |
+| `Right` / `PageDown` / `Space` | Next picture |
+| `Home` / `End` | First / last picture |
+| `Up` / `+` | Zoom in |
+| `Down` / `-` | Zoom out |
+| `0` | Fit to window |
+| `1` | Actual size |
+| `R` / `Shift+R` | Rotate right / left |
+| `S` | Sharpen |
+| `I` | Show / hide info |
+| `F` | Full screen |
+| `F11` | Start / stop slideshow |
+| `Esc` | Leave full screen or slideshow |
+| `Del` | Delete the picture (Recycle Bin) |
+| `Ctrl+C` | Copy the picture |
+| `Ctrl+O` | Open a picture |
+| `Ctrl+P` | Print |
 
 ---
 
-## Lisans
+## License
 
-Fotoğraf Görüntüleyici **PolyForm Noncommercial License 1.0.0** ile lisanslıdır — bkz. [LICENSE](LICENSE) veya <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+Photo Viewer is licensed under the **PolyForm Noncommercial License 1.0.0** — see [LICENSE](LICENSE) or <https://polyformproject.org/licenses/noncommercial/1.0.0>.
 
-- **İzin verilen:** kişisel ve diğer ticari olmayan kullanım (inceleme, hobi projeleri, özel eğlence, araştırma, ticari olmayan kuruluşlar).
-- **Yasak:** ticari kullanım, ticari dağıtım ve programın satılması.
+- **Allowed:** personal and other non-commercial use (study, hobby projects, private entertainment, research, non-commercial organizations).
+- **Not allowed:** commercial use, commercial distribution, or selling the software.
 
-Copyright (c) 2026 mudoss. Ticari lisans için yazarla iletişime geçin.
+Copyright (c) 2026 mudoss. For commercial licensing, contact the author.
